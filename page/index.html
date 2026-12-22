@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Storyboard The Artemise Show</title>
+<meta name="claude:search" content="Storyboard et maquette vidéo du générique de 15 secondes de The Artemise Show. On y regarde la maquette avec le son, on lit le découpage plan par plan, on compare trois narrations et on essaie un titre d'épisode. Page bordeaux, rose et crème, titres en Bodoni.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bx:#48142F;--rp:#EFAFCB;--rc:#F6D3E1;--cr:#F5E9DF;--nuit:#2a0a1b}
+*{box-sizing:border-box;min-width:0}html{background:var(--nuit)}
+body{margin:0;background:var(--nuit);color:var(--cr);font:17px/1.55 Jost,'Century Gothic',sans-serif;overflow-x:clip}
+section,header{padding:clamp(32px,5vw,72px) max(5vw,16px)}section>*,header>*{max-width:1180px;margin-inline:auto}
+h1,h2,h3{font-family:'Bodoni Moda','Bodoni 72',Didot,serif;font-weight:600;line-height:1.08;margin-block:0 .5em;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:22px;margin-bottom:.25em}
+p{max-width:66ch;margin-block:0 1em}header p,section>p{margin-inline:auto}section>p,header>p{max-width:1180px}section>p>span,header>p>span{display:block;max-width:66ch}
+video,img,canvas{display:block;width:100%;height:auto;background:#16050d}
+.rose{background:var(--rc);color:var(--bx)}.bx{background:var(--bx)}
+ol,ul{margin-block:0;padding:0;list-style:none}
+.plans{display:grid;gap:clamp(28px,4vw,48px)}
+.plans li{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:center}
+.plans b{color:var(--rp);font-weight:500}.plans p{margin-bottom:.5em}.tc{font-size:15px;color:var(--rp);margin-bottom:.3em}
+.voix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.voix q{display:block;font:italic 500 25px/1.25 'Bodoni Moda',Didot,serif;margin-bottom:.6em;quotes:'« ' ' »'}audio{width:100%;margin-top:4px}
+.essai{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,3vw,40px);align-items:start}
+label{display:block;margin-bottom:16px;font-weight:500}input{display:block;width:100%;margin-top:6px;font:17px Jost,sans-serif;padding:11px 12px;border:1px solid var(--rp);background:var(--nuit);color:var(--cr);border-radius:0}
+button{font:500 17px Jost,sans-serif;min-height:46px;padding:0 20px;border:0;background:var(--rp);color:var(--bx);cursor:pointer}:focus-visible{outline:3px solid var(--cr);outline-offset:3px}
+.deux{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.deux li{padding:12px 0;border-top:1px solid color-mix(in srgb,currentColor 30%,transparent)}.deux li b{font-weight:500}
+@media(max-width:760px){.plans li,.voix,.essai,.deux{grid-template-columns:minmax(0,1fr)}.plans li{gap:12px}}
+</style></head><body>
+<header>
+<h1>Tout était bien enfilé. Et puis le collier a cassé.</h1>
+<video id="film" controls playsinline preload="metadata" poster="p9.jpg" src="maquette.mp4"></video>
+<p style="margin-top:20px"><span>Maquette du générique, 15 secondes, à regarder avec le son. La musique, la voix, les perles et le titre sont animés pour de vrai. Les cartons « ton plan ici » marquent la place de tes vidéos.</span></p>
+</header>
+<section class="rose">
+<h2>L'idée : la perle est ton « plot twist »</h2>
+<div class="deux"><p>Un collier de perles, c'est la vie bien rangée qu'on imaginait plus jeune. Il casse : c'est la vingtaine. Une seule perle continue sa route, traverse le générique et finit exactement dans le O de SHOW.</p>
+<p>Tu y gagnes un symbole à toi, qui pourra servir partout : une perle qui roule pour changer de séquence, cinq notes de musique pour signer une vidéo, un collier par format, de The Diaries à Girls Talk.</p></div>
+</section>
+<section>
+<h2>Le découpage, plan par plan</h2>
+<ol class="plans" id="plans"></ol>
+</section>
+<section class="bx">
+<h2>Trois narrations, une seule à garder</h2>
+<p><span>Ma préférence va à la première : elle raconte ta signature sans la citer, et elle ne vieillira pas. C'est elle qu'on entend dans la maquette. La voix est une voix de synthèse.</span></p>
+<div class="voix">
+<div><q>Elle avait tout prévu… sauf la suite.</q><p>Le mystère, puis la chute. Elle colle à la perle qui s'arrête net.</p><audio controls preload="none" src="nar_A.mp3"></audio></div>
+<div><q>La vingtaine ? Elle attend toujours le mode d'emploi.</q><p>La plus drôle. Reprend ta sous-signature, mais te lie à ton âge.</p><audio controls preload="none" src="nar_B.mp3"></audio></div>
+<div><q>Tout le monde a ses secrets. Elle, elle les filme.</q><p>La plus piquante. Un parfum de potins plus marqué.</p><audio controls preload="none" src="nar_C.mp3"></audio></div>
+</div>
+</section>
+<section>
+<h2>Essaie un titre d'épisode</h2>
+<div class="essai"><div>
+<label for="t1">Titre<input id="t1" maxlength="26" value="FRIENDSMAS"></label>
+<label for="t2">Sous-titre<input id="t2" maxlength="48" value="The Christmas Gathering"></label>
+<button id="go" type="button">Rejouer l'animation</button></div>
+<canvas id="c" width="1920" height="1080" role="img" aria-label="Aperçu du titre d'épisode sur le rideau bordeaux"></canvas></div>
+</section>
+<section class="rose">
+<h2>Ce que j'attends de toi</h2>
+<div class="deux">
+<div><h3>Quatre choix à valider</h3><ul>
+<li><b>Le concept.</b> La perle comme fil rouge : oui, ou une autre piste ?</li>
+<li><b>La narration.</b> 1, 2 ou 3. Et cette voix, ou un enregistrement ?</li>
+<li><b>La musique.</b> Le caractère te plaît ? Plus mystérieuse, plus pop, plus rétro ? Les instruments sont encore virtuels.</li>
+<li><b>Le regard caméra.</b> Ton portrait vient de ton Canva. Je le garde en attendant ta vidéo ?</li></ul></div>
+<div><h3>Tes vidéos pour le générique</h3><ul>
+<li><b>Indispensable :</b> toi qui lèves les yeux vers la caméra, sourire en coin, 4 secondes.</li>
+<li><b>La bande :</b> un fou rire, avec filles et garçons, tous d'accord pour apparaître.</li>
+<li><b>Détails :</b> rouge à lèvres, talons, bijoux, verre qui trinque.</li>
+<li><b>Mouvement :</b> la ville la nuit, un voyage, une route, une soirée, toi au travail sur un projet.</li>
+<li><b>À éviter :</b> les images de Noël. Le générique doit servir toute l'année.</li></ul></div></div>
+</section>
+<section class="bx">
+<h2>Friendsmas : l'analyse avant l'histoire</h2>
+<div class="deux"><p>Je ne propose pas encore de structure pour l'épisode, parce que je n'ai pas vu tes rushs. Une fois reçus, je les visionne et je les transcris, puis je te rends la liste des meilleurs moments avec leurs minutages, les soucis de son ou d'image et un storyboard à valider.</p>
+<p>Aide-moi avec trois informations : qui est qui dans la bande, le moment que tout le monde raconte encore, et ce qui n'a pas marché ce jour-là. C'est souvent là que se cache l'épisode.</p></div>
+</section>
+<script>{
+const P=[
+["0 à 1,5 s","Le collier","Travelling le long d'un rang de perles, devant un rideau bordeaux. Le fil se met à trembler.","Piano et célesta : cinq notes, dont une volontairement « de travers ». C'est ta signature sonore.","Animation, rien à fournir"],
+["1,5 à 3 s","La rupture","Le fil casse. Les perles rebondissent sur le satin, l'une d'elles fonce vers l'objectif et l'image bascule en rose clair.","Coup d'archet, puis les perles tombent en notes de carillon. Roulement de timbales.","Animation, rien à fournir"],
+["3 à 4 s","Les volets","Trois bandes verticales claquent en place, en décalé. Tes vidéos verticales y trouvent leur place.","Le thème démarre : batterie, basse, piano et violons.","Tes préparatifs et tes détails"],
+["4 à 5 s","La bande","Plein écran, caméra à l'épaule, aucun effet. On respire et on vous voit vivre.","Le thème continue. On peut laisser passer ton vrai rire.","Un fou rire entre amis"],
+["5 à 6 s","Les tirages","Trois tirages tombent sur la table au flash, façon années 2000. L'image continue de bouger dans le cadre.","Deux éclats de flash calés sur les temps.","Ville la nuit, talons, regard en coin"],
+["6 à 7 s","La pellicule","Un film défile à toute vitesse et s'arrête net sur le dernier plan.","Descente de toms, puis la musique se retire.","Voyage, projets, route, soirée"],
+["7 à 9,3 s","La perle seule","Une perle roule sur le satin, sous un projecteur. Elle ralentit, puis s'arrête.","Cordes pincées à pas de loup. « Elle avait tout prévu… » Silence.","Animation, rien à fournir"],
+["9,3 à 10,7 s","Le regard","Toi, face caméra, avancée très lente. Le seul plan où tu nous regardes.","« … sauf la suite. » Un glissando de harpe monte.","Ton regard caméra"],
+["10,7 à 13 s","Le titre","Les lettres en relief pivotent et se mettent en place. La perle tombe dans le O de SHOW.","L'orchestre bascule du mineur au majeur : le retournement s'entend.","Animation, rien à fournir"],
+["13 à 15 s","Le titre d'épisode","La caméra descend le long du rideau. Le titre sort lettre par lettre, puis fondu.","Les cinq notes reviennent en carillon. Une dernière touche sèche et malicieuse.","Un titre et un sous-titre"]];
+plans.innerHTML=P.map((p,i)=>`<li><img src="p${i+1}.jpg" alt="Image du plan : ${p[1]}" loading="lazy" width="960" height="540"><div><div class="tc">${p[0]}</div><h3>${p[1]}</h3><p>${p[2]}</p><p><b>Son.</b> ${p[3]}</p><p><b>À fournir.</b> ${p[4]}</p></div></li>`).join('');
+const x=c.getContext('2d'),bg=new Image;let T0=0,raf=0;const cl=v=>Math.min(1,Math.max(0,v)),eo=v=>1-(1-v)**4,sg=(t,a,b)=>cl((t-a)/(b-a));
+const B="'Bodoni Moda','Bodoni 72',Didot,serif";
+function ep(T,a,b){x.drawImage(bg,0,0,1920,1080);x.save();x.textAlign='center';let s=230;x.font=`600 ${s}px ${B}`;const m=()=>[...a].reduce((q,k)=>q+x.measureText(k).width+s*.03,-s*.03);let w=m();if(w>1500){s*=1500/w;x.font=`600 ${s}px ${B}`;w=m()}let X=960-w/2;const by=590;[...a].forEach((k,i)=>{const cw=x.measureText(k).width,e=eo(sg(T,i*.035,i*.035+.55));x.save();x.beginPath();x.rect(X-60,by-s*1.1,cw+120,s*1.42);x.clip();x.globalAlpha=cl(e*2);x.fillStyle='#F5E9DF';x.fillText(k,X+cw/2,by+(1-e)*s*1.05);x.restore();X+=cw+s*.03});
+const e=eo(sg(T,.35,1.1)),L=Math.min(560,w/2)*e;x.fillStyle='#EFAFCB';x.fillRect(960-L,667,2*L,2.5);const q=eo(sg(T,.45,1.2));x.globalAlpha=q;let z=66;x.font=`italic 500 ${z}px ${B}`;const v=x.measureText(b).width;if(v>1400){z*=1400/v;x.font=`italic 500 ${z}px ${B}`}x.fillText(b,960,768+(1-q)*26);x.restore()}
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function end(){cancelAnimationFrame(raf);ep(3,t1.value.toUpperCase(),t2.value)}
+function play(){if(calm)return end();cancelAnimationFrame(raf);T0=performance.now();const f=n=>{const T=(n-T0)/1000;ep(T,t1.value.toUpperCase(),t2.value);if(T<2)raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)}
+bg.onload=()=>{end();Promise.all([document.fonts.load(`600 40px 'Bodoni Moda'`),document.fonts.load(`italic 500 40px 'Bodoni Moda'`)]).then(end,end)};bg.src='rideau.jpg';
+t1.oninput=t2.oninput=end;go.onclick=play;
+const M=[...document.querySelectorAll('audio,video')];M.forEach(m=>m.onplay=()=>M.forEach(o=>o!==m&&o.pause()));
+}</script>
+<script type="module">const h=self.claude?.hot;h?.snapshot?.(()=>({a:t1.value,b:t2.value}));h?.ready?.(d=>{if(d?.a!=null){t1.value=d.a;t2.value=d.b;t1.dispatchEvent(new Event('input'))}})</script>
+</body></html>

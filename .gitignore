@@ -1,0 +1,20 @@
+node_modules/
+eng/bundle.js
+# rendus et sons regenerables
+eng/h[AB]/
+eng/hi/
+eng/l*/
+eng/blank/
+aud/st_*
+aud/*.wav
+!aud/F?.wav
+# modeles de voix (350 Mo)
+voice/
+# photos, rushs et videos ou apparaissent des personnes : jamais dans ce depot public
+rushs/
+eng/a/*.jpg
+page/p3.jpg
+page/p8.jpg
+*.mp4
+*.mov
+.env*
